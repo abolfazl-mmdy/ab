@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "azad site", "azad site\", "{4CA8A374-A2BE-490B-AD64-E95040C91A98}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_51229"
+		Debug.AspNetCompiler.PhysicalPath = "azad site\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_51229\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_51229"
+		Release.AspNetCompiler.PhysicalPath = "azad site\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_51229\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "51229"
+		SlnRelativePath = "azad site\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4CA8A374-A2BE-490B-AD64-E95040C91A98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4CA8A374-A2BE-490B-AD64-E95040C91A98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {61893D80-3A38-4880-87EC-3F59BCA76E00}
+	EndGlobalSection
+EndGlobal
